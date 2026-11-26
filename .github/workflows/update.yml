@@ -1,5 +1,6 @@
 name: Update Naukri Profile
 
+
 on:
   schedule:
     - cron: "*/40 * * * *"  # Runs every 4 minute
